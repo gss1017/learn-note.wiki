@@ -1,4 +1,4 @@
-Welcome to the learn-note wiki!
+
 ### 3 和 4 之间的输出为啥没有延迟？？？
 - 从理论上来讲setTimeout 是通过自身函数执行时开始延时的, 底下代码的time输出验证了这一点
 
